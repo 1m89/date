@@ -1,4 +1,4 @@
-const CACHE_NAME = 'record-cache-v4';
+const CACHE_NAME = 'record-cache-v1';
 const urlsToCache = [
   '/date/',
   '/date/index.html',

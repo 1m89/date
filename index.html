@@ -3,7 +3,8 @@
 <meta name="theme-color" content="#F5F1E8">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="记录"><style>*{margin:0;padding:0;box-sizing:border-box}:root{--blue:#8FA5AE;--blue-dark:#6B8691;--blue-light:#B5C7CE;--cream:#F5F1E8;--border:#D4CAB8;--text:#3D3D3D;--text-light:#8B8B8B}body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;background:linear-gradient(145deg,#E8EEF0,#F5F1E8);color:var(--text);min-height:100vh;padding-bottom:60px}::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:var(--blue-light);border-radius:3px}::-webkit-scrollbar-thumb:hover{background:var(--blue)}.header{background:var(--blue-dark);padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 2px 6px rgba(0,0,0,0.1);position:sticky;top:0;z-index:100}.date-picker{flex:1;max-width:200px}.date-input{width:100%;padding:6px 10px;border:none;border-radius:6px;font-size:13px;background:white;color:var(--text)}.header-btns{display:flex;gap:6px}.btn{padding:6px 12px;border:none;border-radius:6px;font-size:12px;cursor:pointer;transition:all 0.2s;font-family:inherit}.btn-add{background:white;color:var(--blue-dark);font-weight:500}.btn-add:hover{background:#f0f0f0}.btn-ghost{background:transparent;color:var(--text-light);border:1px solid var(--border)}.btn-ghost:hover{border-color:var(--blue);color:var(--blue-dark)}.btn-header{background:transparent;border:none;color:rgba(255,255,255,0.8)}.btn-header:hover{background:rgba(255,255,255,0.15);color:white}.container{max-width:680px;margin:0 auto;padding:16px 12px}.stats-panel{background:var(--cream);border:1.5px solid var(--border);border-radius:8px;padding:12px;margin-bottom:14px;box-shadow:2px 2px 0 var(--blue-light);display:flex;align-items:center;justify-content:space-around;gap:12px}.stat-item{text-align:center;flex:1}.stat-value{font-size:20px;font-weight:600;color:var(--blue-dark);margin-bottom:2px}.stat-label{font-size:11px;color:var(--text-light)}.stat-mood{font-size:24px}.search-section{margin-bottom:16px}.search-bar{position:relative}.search-input{width:100%;padding:10px 40px 10px 14px;border:1.5px solid var(--border);border-radius:8px;font-size:13px;font-family:inherit;background:white;color:var(--text);box-shadow:2px 2px 0 var(--blue-light);transition:all 0.2s}.search-input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-light),2px 2px 0 var(--blue-light)}.search-clear{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--text-light);font-size:18px;cursor:pointer;line-height:1;display:none}.search-clear.show{display:block}.search-results{margin-top:10px}.result-item{background:var(--cream);border:1.5px solid var(--border);border-radius:8px;padding:10px 12px;margin-bottom:8px;cursor:pointer;transition:all 0.2s;box-shadow:2px 2px 0 var(--blue-light)}.result-item:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--blue-light)}.result-date{font-size:11px;color:var(--text-light);margin-bottom:4px}.result-content{font-size:13px;line-height:1.5;color:var(--text);max-height:80px;overflow-y:auto;white-space:pre-wrap;word-wrap:break-word}.result-content mark{background:var(--blue-light);color:var(--blue-dark);padding:1px 3px;border-radius:3px}.date-title{font-size:13px;color:var(--text-light);margin-bottom:12px;text-align:center;cursor:pointer;padding:4px 8px;border-radius:4px;transition:all 0.2s;display:inline-block;width:100%}.date-title:hover{background:var(--blue-light);color:var(--blue-dark)}.entries{display:flex;flex-direction:column;gap:10px}.entry{background:var(--cream);border:1.5px solid var(--border);border-radius:8px;padding:12px;box-shadow:2px 2px 0 var(--blue-light),2px 2px 0 1px var(--border);transition:all 0.2s}.entry:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--blue-light),3px 3px 0 1px var(--border)}.entry-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}.entry-time{font-size:12px;color:var(--text-light);display:flex;align-items:center;gap:6px}.entry-mood{font-size:16px}.entry-actions{display:flex;gap:4px}.btn-small{padding:3px 8px;font-size:11px;border:1px solid var(--border);background:white;color:var(--text-light)}.btn-small:hover{background:var(--blue-light);color:var(--blue-dark);border-color:var(--blue-light)}.entry-content{font-size:13px;line-height:1.6;color:var(--text);white-space:pre-wrap;word-wrap:break-word;max-height:120px;overflow-y:auto}.entry-tags{margin-top:8px;display:flex;gap:4px;flex-wrap:wrap}.tag{background:var(--blue-light);color:var(--blue-dark);padding:2px 8px;border-radius:10px;font-size:10px}.empty{text-align:center;padding:40px 20px;color:var(--text-light);font-size:13px}.modal{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:none;align-items:center;justify-content:center;z-index:300;padding:20px;backdrop-filter:blur(2px)}.modal.show{display:flex}.modal-box{background:var(--cream);border-radius:10px;border:1.5px solid var(--border);width:100%;max-width:440px;box-shadow:4px 4px 0 var(--blue-light)}.modal-header{padding:12px 14px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:500;color:var(--blue-dark)}.modal-close{background:none;border:none;font-size:20px;cursor:pointer;color:var(--text-light);line-height:1}.modal-body{padding:14px}.form-group{margin-bottom:12px}.form-label{font-size:11px;color:var(--text-light);margin-bottom:4px;display:block}.form-input{width:100%;padding:8px 10px;border:1.5px solid var(--border);border-radius:6px;font-size:13px;font-family:inherit;background:white;color:var(--text)}.form-input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-light)}textarea.form-input{min-height:120px;resize:none;line-height:1.6}.mood-selector{display:flex;gap:6px}.mood-btn{flex:1;padding:8px;border:1.5px solid var(--border);border-radius:6px;background:white;font-size:18px;cursor:pointer;transition:all 0.2s}.mood-btn:hover{transform:scale(1.05);border-color:var(--blue)}.mood-btn.active{border-color:var(--blue-dark);background:var(--blue-light)}.tag-input-group{display:flex;gap:4px;flex-wrap:wrap;align-items:center;padding:6px 8px;border:1.5px solid var(--border);border-radius:6px;background:white;min-height:34px}.tag-input-group:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-light)}.tag-item{background:var(--blue-light);color:var(--blue-dark);padding:2px 8px;border-radius:10px;font-size:11px;display:inline-flex;align-items:center;gap:4px}.tag-remove{cursor:pointer;font-weight:bold;line-height:1}.tag-input{border:none;outline:none;flex:1;min-width:60px;font-size:12px;font-family:inherit;background:transparent;resize:none}.modal-footer{padding:10px 14px;border-top:1px solid var(--border);display:flex;gap:8px;justify-content:flex-end}.view-card{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:none;align-items:center;justify-content:center;z-index:250;padding:20px;backdrop-filter:blur(2px)}.view-card.show{display:flex}.view-card-box{background:var(--cream);border-radius:10px;border:1.5px solid var(--border);width:100%;max-width:500px;max-height:80vh;box-shadow:4px 4px 0 var(--blue-light);display:flex;flex-direction:column}.view-card-header{padding:12px 14px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-shrink:0}.view-card-time{font-size:13px;color:var(--text-light);display:flex;align-items:center;gap:6px}.view-card-actions{display:flex;gap:6px}.view-card-content{padding:14px;overflow-y:auto;flex:1;font-size:13px;line-height:1.6;color:var(--text);white-space:pre-wrap;word-wrap:break-word}.view-card-tags{padding:0 14px 14px;display:flex;gap:4px;flex-wrap:wrap;flex-shrink:0}.confirm-box{max-width:360px}.confirm-message{padding:20px 14px;font-size:14px;line-height:1.6;color:var(--text);text-align:center}.confirm-footer{padding:10px 14px;display:flex;gap:8px}.confirm-footer .btn{flex:1}.btn-danger{background:#D97777;color:white}.btn-danger:hover{background:#C56565}.settings-page{display:none}.record-date-card{background:var(--cream);border:1.5px solid var(--border);border-radius:8px;padding:12px 14px;margin-bottom:10px;cursor:pointer;transition:all 0.2s;box-shadow:2px 2px 0 var(--blue-light)}.record-date-card:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--blue-light)}.record-date-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}.record-date-title{font-size:14px;font-weight:500;color:var(--blue-dark)}.record-date-count{font-size:12px;color:var(--text-light)}.record-date-tags{display:flex;gap:4px;flex-wrap:wrap}.record-date-tag{background:var(--blue-light);color:var(--blue-dark);padding:2px 6px;border-radius:8px;font-size:10px}.settings-section{background:var(--cream);border:1.5px solid var(--border);border-radius:8px;padding:14px;margin-bottom:12px;box-shadow:2px 2px 0 var(--blue-light)}.settings-title{font-size:12px;color:var(--text-light);margin-bottom:10px;font-weight:500}.settings-item{display:flex;align-items:center;justify-content:space-between;padding:8px 0}.settings-label{font-size:13px;color:var(--text)}.settings-value{font-size:13px;color:var(--blue-dark);font-weight:500}input[type="file"]{display:none}.tag-cloud{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tag-cloud-item{background:var(--blue-light);color:var(--blue-dark);padding:4px 10px;border-radius:12px;font-size:12px;cursor:pointer;transition:all 0.2s;display:inline-flex;align-items:center;gap:4px}.tag-cloud-item:hover{background:var(--blue-dark);color:white;transform:translateY(-1px)}.tag-count{font-size:10px;opacity:0.8}.toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:var(--blue-dark);color:white;padding:10px 20px;border-radius:20px;font-size:13px;opacity:0;pointer-events:none;transition:opacity 0.3s;z-index:300}.toast.show{opacity:1}</style></head><body><div class="header"><div class="date-picker"><input type="date" id="datePicker" class="date-input" onchange="onDateChange()"></div><div class="header-btns"><button class="btn btn-header" onclick="backToToday()">主页</button><button class="btn btn-header" onclick="showSettingsPage()">设置</button><button class="btn btn-add" onclick="showAddModal()">+ 新增</button></div></div><div id="mainPage" class="container"><div class="stats-panel"><div class="stat-item"><div class="stat-value" id="monthCount">0</div><div class="stat-label">本月记录</div></div><div class="stat-item"><div class="stat-mood" id="topMood">-</div><div class="stat-label">最常心情</div></div></div><div class="search-section"><div class="search-bar"><input 
+<meta name="apple-mobile-web-app-title" content="记录"><style>*{margin:0;padding:0;box-sizing:border-box}:root{--blue:#8FA5AE;--blue-dark:#6B8691;--blue-light:#B5C7CE;--cream:#F5F1E8;--border:#D4CAB8;--text:#3D3D3D;--text-light:#8B8B8B}body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;background:linear-gradient(145deg,#E8EEF0,#F5F1E8);color:var(--text);min-height:100vh;padding-bottom:60px}::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:var(--blue-light);border-radius:3px}::-webkit-scrollbar-thumb:hover{background:var(--blue)}.header{background:var(--blue-dark);padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 2px 6px rgba(0,0,0,0.1);position:sticky;top:0;z-index:100}.date-picker{flex:1;max-width:200px}.date-input{width:100%;padding:6px 10px;border:none;border-radius:6px;font-size:13px;background:white;color:var(--text)}.header-btns{display:flex;gap:6px}.btn{padding:6px 12px;border:none;border-radius:6px;font-size:12px;cursor:pointer;transition:all 0.2s;font-family:inherit}.btn-add{background:white;color:var(--blue-dark);font-weight:500}.btn-add:hover{background:#f0f0f0}.btn-ghost{background:transparent;color:var(--text-light);border:1px solid var(--border)}.btn-ghost:hover{border-color:var(--blue);color:var(--blue-dark)}.btn-header{background:transparent;border:none;color:rgba(255,255,255,0.8)}.btn-header:hover{background:rgba(255,255,255,0.15);color:white}.container{max-width:680px;margin:0 auto;padding:16px 12px}.stats-panel{background:var(--cream);border:1.5px solid var(--border);border-radius:8px;padding:12px;margin-bottom:14px;box-shadow:2px 2px 0 var(--blue-light);display:flex;align-items:center;justify-content:space-around;gap:12px}.stat-item{text-align:center;flex:1}.stat-value{font-size:20px;font-weight:600;color:var(--blue-dark);margin-bottom:2px}.stat-label{font-size:11px;color:var(--text-light)}.stat-mood{font-size:24px}.search-section{margin-bottom:16px}.search-bar{position:relative}.search-input{width:100%;padding:10px 40px 10px 14px;border:1.5px solid var(--border);border-radius:8px;font-size:13px;font-family:inherit;background:white;color:var(--text);box-shadow:2px 2px 0 var(--blue-light);transition:all 0.2s}.search-input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-light),2px 2px 0 var(--blue-light)}.search-clear{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--text-light);font-size:18px;cursor:pointer;line-height:1;display:none}.search-clear.show{display:block}.search-results{margin-top:10px}.result-item{background:var(--cream);border:1.5px solid var(--border);border-radius:8px;padding:10px 12px;margin-bottom:8px;cursor:pointer;transition:all 0.2s;box-shadow:2px 2px 0 var(--blue-light)}.result-item:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--blue-light)}.result-date{font-size:11px;color:var(--text-light);margin-bottom:4px}.result-content{font-size:13px;line-height:1.5;color:var(--text);max-height:80px;overflow-y:auto;white-space:pre-wrap;word-wrap:break-word}.result-content mark{background:var(--blue-light);color:var(--blue-dark);padding:1px 3px;border-radius:3px}.date-title{font-size:13px;color:var(--text-light);margin-bottom:12px;text-align:center;cursor:pointer;padding:4px 8px;border-radius:4px;transition:all 0.2s;display:inline-block;width:100%}.date-title:hover{background:var(--blue-light);color:var(--blue-dark)}.entries{display:flex;flex-direction:column;gap:10px}.entry{background:var(--cream);border:1.5px solid var(--border);border-radius:8px;padding:12px;box-shadow:2px 2px 0 var(--blue-light),2px 2px 0 1px var(--border);transition:all 0.2s}.entry:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--blue-light),3px 3px 0 1px var(--border)}.entry-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}.entry-time{font-size:12px;color:var(--text-light);display:flex;align-items:center;gap:6px}.entry-mood{font-size:16px}.entry-actions{display:flex;gap:4px}.btn-small{padding:3px 8px;font-size:11px;border:1px solid var(--border);background:white;color:var(--text-light)}.btn-small:hover{background:var(--blue-light);color:var(--blue-dark);border-color:var(--blue-light)}.entry-content{font-size:13px;line-height:1.6;color:var(--text);white-space:pre-wrap;word-wrap:break-word;max-height:120px;overflow-y:auto}.entry-tags{margin-top:8px;display:flex;gap:4px;flex-wrap:wrap}.tag{background:var(--blue-light);color:var(--blue-dark);padding:2px 8px;border-radius:10px;font-size:10px}.empty{text-align:center;padding:40px 20px;color:var(--text-light);font-size:13px}.modal{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:none;align-items:center;justify-content:center;z-index:300;padding:20px;backdrop-filter:blur(2px)}.modal.show{display:flex}.modal-box{background:var(--cream);border-radius:10px;border:1.5px solid var(--border);width:100%;max-width:440px;box-shadow:4px 4px 0 var(--blue-light)}.modal-header{padding:12px 14px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:500;color:var(--blue-dark)}.modal-close{background:none;border:none;font-size:20px;cursor:pointer;color:var(--text-light);line-height:1}.modal-body{padding:14px}.form-group{margin-bottom:12px}.form-label{font-size:11px;color:var(--text-light);margin-bottom:4px;display:block}.form-input{width:100%;padding:8px 10px;border:1.5px solid var(--border);border-radius:6px;font-size:13px;font-family:inherit;background:white;color:var(--text)}.form-input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-light)}textarea.form-input{min-height:120px;resize:none;line-height:1.6}.mood-selector{display:flex;gap:6px}.mood-btn{flex:1;padding:8px;border:1.5px solid var(--border);border-radius:6px;background:white;font-size:18px;cursor:pointer;transition:all 0.2s}.mood-btn:hover{transform:scale(1.05);border-color:var(--blue)}.mood-btn.active{border-color:var(--blue-dark);background:var(--blue-light)}.tag-input-group{display:flex;gap:4px;flex-wrap:wrap;align-items:center;padding:6px 8px;border:1.5px solid var(--border);border-radius:6px;background:white;min-height:34px}.tag-input-group:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-light)}.tag-item{background:var(--blue-light);color:var(--blue-dark);padding:2px 8px;border-radius:10px;font-size:11px;display:inline-flex;align-items:center;gap:4px}.tag-remove{cursor:pointer;font-weight:bold;line-height:1}.tag-input{border:none;outline:none;flex:1;min-width:60px;font-size:12px;font-family:inherit;background:transparent;resize:none}.modal-footer{padding:10px 14px;border-top:1px solid var(--border);display:flex;gap:8px;justify-content:flex-end}.view-card{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:none;align-items:center;justify-content:center;z-index:250;padding:20px;backdrop-filter:blur(2px)}.view-card.show{display:flex}.view-card-box{background:var(--cream);border-radius:10px;border:1.5px solid var(--border);width:100%;max-width:500px;max-height:80vh;box-shadow:4px 4px 0 var(--blue-light);display:flex;flex-direction:column}.view-card-header{padding:12px 14px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-shrink:0}.view-card-time{font-size:13px;color:var(--text-light);display:flex;align-items:center;gap:6px}.view-card-actions{display:flex;gap:6px}.view-card-content{padding:14px;overflow-y:auto;flex:1;font-size:13px;line-height:1.6;color:var(--text);white-space:pre-wrap;word-wrap:break-word}.view-card-tags{padding:0 14px 14px;display:flex;gap:4px;flex-wrap:wrap;flex-shrink:0}.confirm-box{max-width:360px}.confirm-message{padding:20px 14px;font-size:14px;line-height:1.6;color:var(--text);text-align:center}.confirm-footer{padding:10px 14px;display:flex;gap:8px}.confirm-footer .btn{flex:1}.btn-danger{background:#D97777;color:white}.btn-danger:hover{background:#C56565}.settings-page{display:none}.record-date-card{background:var(--cream);border:1.5px solid var(--border);border-radius:8px;padding:12px 14px;margin-bottom:10px;cursor:pointer;transition:all 0.2s;box-shadow:2px 2px 0 var(--blue-light)}.record-date-card:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--blue-light)}.record-date-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}.record-date-title{font-size:14px;font-weight:500;color:var(--blue-dark)}.record-date-count{font-size:12px;color:var(--text-light)}.record-date-tags{display:flex;gap:4px;flex-wrap:wrap}.record-date-tag{background:var(--blue-light);color:var(--blue-dark);padding:2px 6px;border-radius:8px;font-size:10px}.settings-section{background:var(--cream);border:1.5px solid var(--border);border-radius:8px;padding:14px;margin-bottom:12px;box-shadow:2px 2px 0 var(--blue-light)}.settings-title{font-size:12px;color:var(--text-light);margin-bottom:10px;font-weight:500}.settings-item{display:flex;align-items:center;justify-content:space-between;padding:8px 0}.settings-label{font-size:13px;color:var(--text)}.settings-value{font-size:13px;color:var(--blue-dark);font-weight:500}input[type="file"]{display:none}.tag-cloud{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tag-cloud-item{background:var(--blue-light);color:var(--blue-dark);padding:4px 10px;border-radius:12px;font-size:12px;cursor:pointer;transition:all 0.2s;display:inline-flex;align-items:center;gap:4px}.tag-cloud-item:hover{background:var(--blue-dark);color:white;transform:translateY(-1px)}.tag-count{font-size:10px;opacity:0.8}.toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:var(--blue-dark);color:white;padding:10px 20px;border-radius:20px;font-size:13px;opacity:0;pointer-events:none;transition:opacity 0.3s;z-index:300}.toast.show{opacity:1}</style><base target="_blank">
+</head><body><div class="header"><div class="date-picker"><input type="date" id="datePicker" class="date-input" onchange="onDateChange()"></div><div class="header-btns"><button class="btn btn-header" onclick="backToToday()">主页</button><button class="btn btn-header" onclick="showSettingsPage()">设置</button><button class="btn btn-add" onclick="showAddModal()">+ 新增</button></div></div><div id="mainPage" class="container"><div class="stats-panel"><div class="stat-item"><div class="stat-value" id="monthCount">0</div><div class="stat-label">本月记录</div></div><div class="stat-item"><div class="stat-mood" id="topMood">-</div><div class="stat-label">最常心情</div></div></div><div class="search-section"><div class="search-bar"><input 
         type="text" 
         id="searchInput" 
         class="search-input" 
@@ -21,5 +22,410 @@ if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('sw.js').catch(err => console.log('SW注册失败:', err));
   });
 }
+</script>
+
+<script>
+/* ===== 修复补丁 =====
+   草稿：确定=恢复并续存，取消=丢弃
+   回收站：删除先进回收站保留30天；折叠展示，点条目看全文后决定恢复/删除
+   时区：日期按本地时间计算
+   提醒：内容有变化且超7天未导出才提醒 */
+(function () {
+  var BIN_KEY = 'diary_recyclebin';
+  var BIN_DAYS = 30;
+  var REMIND_KEY = 'diary_last_backup_remind';
+  var FP_KEY = 'diary_backup_fp';
+  var REMIND_FP_KEY = 'diary_backup_remind_fp';
+  var DAY = 86400000;
+
+  /* ---------- 1. 确认框支持取消回调 ---------- */
+  var _cancelCallback = null;
+  showConfirm = function (message, onConfirm, onCancel) {
+    document.getElementById('confirmMessage').textContent = message;
+    confirmCallback = onConfirm || null;
+    _cancelCallback = onCancel || null;
+    document.getElementById('confirmModal').classList.add('show');
+  };
+  closeConfirm = function () {
+    document.getElementById('confirmModal').classList.remove('show');
+    if (_cancelCallback) { var cb = _cancelCallback; _cancelCallback = null; cb(); }
+    confirmCallback = null;
+  };
+  confirmAction = function () {
+    if (confirmCallback) confirmCallback();
+    confirmCallback = null;
+    _cancelCallback = null;
+    document.getElementById('confirmModal').classList.remove('show');
+  };
+
+  /* ---------- 2. 新增记录 + 草稿 ---------- */
+  showAddModal = function () {
+    editingId = null;
+    document.getElementById('modalTitle').textContent = '新增记录';
+    var now = new Date();
+    document.getElementById('timeInput').value =
+      String(now.getHours()).padStart(2, '0') + ':' +
+      String(now.getMinutes()).padStart(2, '0');
+    selectedMood = 0;
+    selectedTags = [];
+    document.getElementById('contentInput').value = '';
+    updateMoodButtons();
+    updateTagsList();
+    document.getElementById('editModal').classList.add('show');
+    document.getElementById('contentInput').focus();
+    var draft = loadDraft();
+    if (draft) {
+      showConfirm('检测到未保存的草稿，要恢复吗？', function () {
+        document.getElementById('contentInput').value = draft.content || '';
+        if (draft.time) document.getElementById('timeInput').value = draft.time;
+        selectedMood = draft.mood || 0;
+        selectedTags = Array.isArray(draft.tags) ? draft.tags.slice() : [];
+        updateMoodButtons();
+        updateTagsList();
+        saveDraft();
+      }, function () {
+        clearDraft();
+      });
+    }
+  };
+  var _origCloseModal = closeModal;
+  closeModal = function () {
+    clearTimeout(draftTimer); // 取消未到时的存草稿定时器，防止保存后迟到重写
+    var c = document.getElementById('contentInput');
+    if (c && !c.value.trim()) clearDraft();
+    _origCloseModal();
+  };
+
+  // 草稿闸门：编辑框处于关闭状态时拒绝存草稿
+  // （根治"保存后迟到的定时器把已保存内容重新存成草稿"的竞态）
+  var _origSaveDraft = saveDraft;
+  saveDraft = function () {
+    var modal = document.getElementById('editModal');
+    if (!modal || !modal.classList.contains('show')) return;
+    _origSaveDraft();
+  };
+
+  /* ---------- 3. ESC：确认框打开时 ESC=取消 ---------- */
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var cm = document.getElementById('confirmModal');
+    if (cm && cm.classList.contains('show')) {
+      e.stopImmediatePropagation();
+      closeConfirm();
+    }
+  }, true);
+
+  /* ---------- 4. 搜索结果点击后直接弹完整查看卡片 ---------- */
+  var _origViewEntry = viewEntry;
+  viewEntry = function (id) {
+    _origViewEntry(id);
+    showViewCard(id);
+  };
+
+  /* ---------- 5. 时区修复：日期按本地时间算 ---------- */
+  formatDate = function (d) {
+    var y = d.getFullYear();
+    var m = String(d.getMonth() + 1).padStart(2, '0');
+    var dd = String(d.getDate()).padStart(2, '0');
+    return y + '-' + m + '-' + dd;
+  };
+  currentDate = formatDate(new Date());
+  var _dp = document.getElementById('datePicker');
+  if (_dp) _dp.value = currentDate;
+
+  /* ---------- 6. 标签输入过滤 ---------- */
+  var _origHandleTag = handleTagInput;
+  handleTagInput = function (e) {
+    var t = document.getElementById('tagInput');
+    if (t) t.value = t.value.replace(/[<>]/g, '');
+    _origHandleTag(e);
+  };
+
+  /* ---------- 7. 回收站 ---------- */
+  function getBin() {
+    try { return JSON.parse(localStorage.getItem(BIN_KEY)) || []; }
+    catch (e) { return []; }
+  }
+  function saveBin(b) {
+    try { localStorage.setItem(BIN_KEY, JSON.stringify(b)); } catch (e) {}
+  }
+  function purgeBin() {
+    var b = getBin();
+    var cut = Date.now() - BIN_DAYS * DAY;
+    var kept = b.filter(function (x) { return x.deletedAt > cut; });
+    if (kept.length !== b.length) saveBin(kept);
+  }
+  purgeBin();
+
+  /* 撤销机制：删除后5秒内可一键还原 */
+  var _lastDeletedId = null;
+  var _undoTimer = null;
+  function undoDelete() {
+    var id = _lastDeletedId;
+    _lastDeletedId = null;
+    if (!id) return;
+    var bin = getBin();
+    var idx = -1;
+    for (var i = 0; i < bin.length; i++) {
+      if (bin[i].entry.id === id) { idx = i; break; }
+    }
+    if (idx === -1) { toast('这条已在回收站外，无法撤销'); return; }
+    var entry = bin[idx].entry;
+    var entries = getAllEntries();
+    var ids = {};
+    entries.forEach(function (e) { ids[e.id] = 1; });
+    if (!ids[entry.id]) {
+      entries.push(entry);
+      saveAllEntries(entries);
+      loadEntries(); updateTotalCount(); updateMonthStats();
+      if (searchKeyword) doSearch(searchKeyword);
+    }
+    bin.splice(idx, 1);
+    saveBin(bin);
+    renderBin();
+    toast('已撤销删除');
+  }
+  function showUndoToast() {
+    var old = document.getElementById('undoToast');
+    if (old) old.remove();
+    clearTimeout(_undoTimer);
+    var t = document.createElement('div');
+    t.id = 'undoToast';
+    t.style.cssText = 'position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:var(--blue-dark);color:white;padding:10px 14px;border-radius:20px;font-size:13px;z-index:320;display:flex;align-items:center;gap:12px;box-shadow:0 2px 8px rgba(0,0,0,0.25);';
+    var span = document.createElement('span');
+    span.textContent = '已删除';
+    var btn = document.createElement('button');
+    btn.textContent = '撤销';
+    btn.style.cssText = 'background:white;color:var(--blue-dark);border:none;border-radius:12px;padding:3px 12px;font-size:12px;cursor:pointer;font-weight:600;font-family:inherit;';
+    btn.onclick = function () {
+      clearTimeout(_undoTimer);
+      t.remove();
+      undoDelete();
+    };
+    t.appendChild(span);
+    t.appendChild(btn);
+    document.body.appendChild(t);
+    _undoTimer = setTimeout(function () { t.remove(); }, 5000);
+  }
+
+  // 单条删除：不弹确认，删完给5秒撤销窗口
+  deleteEntry = function (id) {
+    var entries = getAllEntries();
+    var entry = entries.find(function (e) { return e.id === id; });
+    if (!entry) return;
+    var rest = entries.filter(function (e) { return e.id !== id; });
+    var bin = getBin();
+    bin.unshift({ entry: entry, deletedAt: Date.now() });
+    saveBin(bin);
+    saveAllEntries(rest);
+    loadEntries(); updateTotalCount(); updateMonthStats();
+    if (searchKeyword) doSearch(searchKeyword);
+    renderBin();
+    _lastDeletedId = id;
+    showUndoToast();
+  };
+
+  clearAllData = function () {
+    var entries = getAllEntries();
+    if (!entries.length) { toast('没有数据'); return; }
+    showConfirm('确定清空全部 ' + entries.length + ' 条记录吗？它们会进入回收站，30天内可恢复。', function () {
+      var now = Date.now();
+      var bin = entries.map(function (e) { return { entry: e, deletedAt: now }; }).concat(getBin());
+      saveBin(bin);
+      localStorage.removeItem(KEY);
+      loadEntries(); updateTotalCount(); updateMonthStats();
+      renderBin();
+      toast('已移入回收站');
+    });
+  };
+
+  // 回收站条目详情弹层：看全文 → 决定恢复或彻底删除
+  // 注意层级要低于确认框(300)，否则二次确认会被盖住
+  function showBinDetail(i) {
+    var bin = getBin();
+    var x = bin[i];
+    if (!x) return;
+    var ov = document.createElement('div');
+    ov.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:260;display:flex;align-items:center;justify-content:center;padding:20px;';
+    var box = document.createElement('div');
+    box.style.cssText = 'background:#F5F1E8;border:1.5px solid #D4CAB8;border-radius:10px;max-width:440px;width:100%;max-height:75vh;display:flex;flex-direction:column;box-shadow:4px 4px 0 #B5C7CE;';
+    var head = document.createElement('div');
+    head.style.cssText = 'padding:12px 14px;border-bottom:1px solid #D4CAB8;font-size:12px;color:#8B8B8B;';
+    head.textContent = '删除于 ' + new Date(x.deletedAt).toLocaleString() + ' · 原记录 ' + x.entry.date + ' ' + (x.entry.time || '');
+    var body = document.createElement('div');
+    body.style.cssText = 'padding:14px;overflow-y:auto;flex:1;font-size:13px;line-height:1.6;white-space:pre-wrap;word-break:break-word;color:#3D3D3D;';
+    body.textContent = x.entry.content || '（无内容）';
+    var foot = document.createElement('div');
+    foot.style.cssText = 'padding:10px 14px;display:flex;gap:8px;border-top:1px solid #D4CAB8;';
+    function mkBtn(label, cls, fn) {
+      var b = document.createElement('button');
+      b.className = 'btn ' + cls;
+      b.textContent = label;
+      b.style.flex = '1';
+      b.onclick = fn;
+      return b;
+    }
+    foot.appendChild(mkBtn('恢复此条', 'btn-add', function () {
+      var entries = getAllEntries();
+      var ids = {};
+      entries.forEach(function (e) { ids[e.id] = 1; });
+      var added = 0;
+      if (!ids[x.entry.id]) { entries.push(x.entry); added = 1; }
+      saveAllEntries(entries);
+      saveBin(getBin().filter(function (_, j) { return j !== i; }));
+      renderBin();
+      loadEntries(); updateTotalCount(); updateMonthStats();
+      toast(added ? '已恢复' : '这条记录还在，未重复恢复');
+      ov.remove();
+    }));
+    foot.appendChild(mkBtn('彻底删除', 'btn-danger', function () {
+      showConfirm('彻底删除后不可恢复，确定删除这条吗？', function () {
+        saveBin(getBin().filter(function (_, j) { return j !== i; }));
+        renderBin();
+        toast('已彻底删除');
+        ov.remove();
+      });
+    }));
+    foot.appendChild(mkBtn('关闭', 'btn-ghost', function () { ov.remove(); }));
+    box.appendChild(head); box.appendChild(body); box.appendChild(foot);
+    ov.appendChild(box);
+    ov.onclick = function (e) { if (e.target === ov) ov.remove(); };
+    document.body.appendChild(ov);
+  }
+
+  function renderBin() {
+    var list = document.getElementById('recycleBinList');
+    if (!list) return;
+    purgeBin();
+    var bin = getBin();
+    var countEl = document.getElementById('binCount');
+    if (countEl) countEl.textContent = bin.length ? bin.length + ' 条' : '';
+    if (!bin.length) {
+      list.innerHTML = '<div style="text-align:center;padding:16px;color:var(--text-light);font-size:12px;">回收站是空的</div>';
+      return;
+    }
+    var html = '<label style="display:flex;align-items:center;gap:6px;font-size:12px;color:var(--text-light);margin-bottom:8px;cursor:pointer;padding-top:2px;">'
+      + '<input type="checkbox" id="binSelectAll"> 全选</label>'
+      + '<div id="binScroll" style="max-height:300px;overflow-y:auto;-webkit-overflow-scrolling:touch;">';
+    bin.forEach(function (x, i) {
+      var dd = new Date(x.deletedAt);
+      var snippet = (x.entry.content || '').replace(/\n/g, ' ');
+      if (snippet.length > 40) snippet = snippet.slice(0, 40) + '…';
+      html += '<div style="display:flex;align-items:flex-start;gap:8px;padding:8px;border:1px solid var(--border);border-radius:6px;margin-bottom:6px;background:white;font-size:12px;color:var(--text);">'
+        + '<input type="checkbox" class="bin-check" data-i="' + i + '" style="margin-top:2px;flex-shrink:0;">'
+        + '<span class="bin-open" data-i="' + i + '" style="flex:1;cursor:pointer;">'
+        + '<span style="color:var(--text-light);">删除于 ' + dd.toLocaleString() + ' · 原记录 ' + x.entry.date + '</span><br>'
+        + escapeHtml(snippet) + '</span></div>';
+    });
+    html += '</div><div style="display:flex;gap:8px;margin-top:10px;">'
+      + '<button class="btn btn-add" id="binRestore" style="flex:1;">恢复所选</button>'
+      + '<button class="btn btn-danger" id="binWipe" style="flex:1;">彻底删除所选</button></div>';
+    list.innerHTML = html;
+
+    document.getElementById('binSelectAll').onchange = function () {
+      var on = this.checked;
+      document.querySelectorAll('.bin-check').forEach(function (c) { c.checked = on; });
+    };
+    document.querySelectorAll('.bin-open').forEach(function (sp) {
+      sp.onclick = function () { showBinDetail(parseInt(sp.getAttribute('data-i'))); };
+    });
+    function checkedIdx() {
+      var idxs = [];
+      document.querySelectorAll('.bin-check').forEach(function (c) {
+        if (c.checked) idxs.push(parseInt(c.getAttribute('data-i')));
+      });
+      return idxs;
+    }
+    function removeFromBin(idxs) {
+      saveBin(getBin().filter(function (_, i) { return idxs.indexOf(i) === -1; }));
+      renderBin();
+    }
+    document.getElementById('binRestore').onclick = function () {
+      var idxs = checkedIdx();
+      if (!idxs.length) { toast('先勾选要恢复的记录'); return; }
+      var entries = getAllEntries();
+      var ids = {};
+      entries.forEach(function (e) { ids[e.id] = 1; });
+      var added = 0;
+      idxs.forEach(function (i) {
+        var e = bin[i].entry;
+        if (!ids[e.id]) { entries.push(e); ids[e.id] = 1; added++; }
+      });
+      saveAllEntries(entries);
+      removeFromBin(idxs);
+      loadEntries(); updateTotalCount(); updateMonthStats();
+      toast('已恢复 ' + added + ' 条');
+    };
+    document.getElementById('binWipe').onclick = function () {
+      var idxs = checkedIdx();
+      if (!idxs.length) { toast('先勾选要删除的记录'); return; }
+      showConfirm('彻底删除后不可恢复，确定删除所选 ' + idxs.length + ' 条吗？', function () {
+        removeFromBin(idxs);
+        toast('已彻底删除');
+      });
+    };
+  }
+
+  // 回收站入口放在"数据管理"区块里，默认折叠
+  (function () {
+    var target = null;
+    document.querySelectorAll('.settings-section').forEach(function (s) {
+      if (s.textContent.indexOf('数据管理') > -1) target = s;
+    });
+    if (!target || document.getElementById('recycleBinList')) return;
+    var wrap = document.createElement('div');
+    wrap.style.marginTop = '4px';
+    wrap.innerHTML = '<div class="settings-item" id="binTitle" style="cursor:pointer;">'
+      + '<span class="settings-label">回收站（保留30天）</span>'
+      + '<span><span id="binCount" style="color:var(--blue-dark);"></span> <span id="binArrow" style="color:var(--text-light);">▸</span></span></div>'
+      + '<div id="recycleBinList" style="display:none;padding-top:6px;"></div>';
+    target.appendChild(wrap);
+    var list = document.getElementById('recycleBinList');
+    document.getElementById('binTitle').onclick = function () {
+      var open = list.style.display !== 'none';
+      list.style.display = open ? 'none' : 'block';
+      document.getElementById('binArrow').textContent = open ? '▸' : '▾';
+    };
+  })();
+  var _origShowSettings = showSettingsPage;
+  showSettingsPage = function () {
+    _origShowSettings();
+    renderBin();
+  };
+
+  /* ---------- 8. 备份提醒 ---------- */
+  function currentJson() { return JSON.stringify(getAllEntries()); }
+  (function checkBackupRemind() {
+    var entries = getAllEntries();
+    if (!entries.length) return;
+    var now = Date.now();
+    if (!localStorage.getItem(REMIND_KEY)) {
+      localStorage.setItem(REMIND_KEY, String(now));
+      return;
+    }
+    var fp = currentJson();
+    var lastExport = parseInt(localStorage.getItem(REMIND_KEY) || '0');
+    var exportedFp = localStorage.getItem(FP_KEY);
+    var remindFp = localStorage.getItem(REMIND_FP_KEY);
+    if (now - lastExport > 7 * DAY && fp !== exportedFp && fp !== remindFp) {
+      localStorage.setItem(REMIND_FP_KEY, fp);
+      setTimeout(function () {
+        showConfirm('内容有更新，且超过 7 天没导出备份了，现在导出一份吗？', function () {
+          exportData();
+        }, function () {});
+      }, 1500);
+    }
+  })();
+  var _origExport = exportData;
+  exportData = function () {
+    _origExport();
+    try {
+      var fp = currentJson();
+      localStorage.setItem(REMIND_KEY, String(Date.now()));
+      localStorage.setItem(FP_KEY, fp);
+      localStorage.setItem(REMIND_FP_KEY, fp);
+    } catch (e) {}
+  };
+})();
 </script>
 </body></html>

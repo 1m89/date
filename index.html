@@ -122,6 +122,47 @@ if ('serviceWorker' in navigator) {
     showViewCard(id);
   };
 
+  /* ---------- 4.5 全部记录页：每条记录可点击弹全文浮窗 ---------- */
+  loadAllRecords = function () {
+    var entries = getAllEntries();
+    var byDate = {};
+    entries.forEach(function (e) {
+      (byDate[e.date] = byDate[e.date] || []).push(e);
+    });
+    var dates = Object.keys(byDate).sort(function (a, b) { return b.localeCompare(a); });
+    var box = document.getElementById('allRecordsList');
+    if (!box) return;
+    if (!dates.length) {
+      box.innerHTML = '<div class="empty">还没有任何记录</div>';
+      return;
+    }
+    var weekdays = ['日', '一', '二', '三', '四', '五', '六'];
+    box.innerHTML = dates.map(function (date) {
+      var list = byDate[date];
+      var tagSet = {};
+      list.forEach(function (e) {
+        (e.tags || []).forEach(function (t) { tagSet[t] = 1; });
+      });
+      var tags = Object.keys(tagSet);
+      var d = new Date(date + 'T00:00:00');
+      var rows = list.map(function (e) {
+        var snip = (e.content || '').replace(/\n/g, ' ');
+        if (snip.length > 30) snip = snip.slice(0, 30) + '…';
+        return '<div onclick="viewEntry(\'' + e.id + '\')" style="padding:6px 8px;font-size:12px;color:var(--text);cursor:pointer;border-top:1px solid var(--border);display:flex;gap:8px;font-family:inherit;">'
+          + '<span style="color:var(--text-light);flex-shrink:0;">' + (e.time || '') + '</span>'
+          + '<span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">' + escapeHtml(snip) + '</span>'
+          + '</div>';
+      }).join('');
+      return '<div class="record-date-card">'
+        + '<div class="record-date-header" onclick="jumpToDate(\'' + date + '\')" style="cursor:pointer;">'
+        + '<span class="record-date-title">' + date + ' 周' + weekdays[d.getDay()] + '</span>'
+        + '<span class="record-date-count">' + list.length + ' 条</span></div>'
+        + (tags.length ? '<div class="record-date-tags">' + tags.map(function (t) { return '<span class="record-date-tag">' + t + '</span>'; }).join('') + '</div>' : '')
+        + rows
+        + '</div>';
+    }).join('');
+  };
+
   /* ---------- 5. 时区修复：日期按本地时间算 ---------- */
   formatDate = function (d) {
     var y = d.getFullYear();
